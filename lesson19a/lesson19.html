@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>The addition of  is  378+353: <span style="text-decoration: underline;" id="addition"></span></h1>
+    
+    <h1>The subtraction of 378-353 is : <span style="text-decoration: underline;" id="subtraction"></span></h1>
+    
+    <h1>The multiplication of 378*353 is : <span style="text-decoration: underline;" id="multiplication"></span></h1>
+    
+    <h1>The division of 378/353 is : <span style="text-decoration: underline;" id="division"></span></h1>
+
+    <script> 
+        var x = 378
+        var y = 353
+
+        var add = x + y
+        document.getElementById("addition").innerHTML = add
+
+        var sub = x - y
+        document.getElementById("subtraction").innerHTML = sub
+
+        var mul = x * y
+        document.getElementById("multiplication").innerHTML = mul
+
+        var div = x / y
+        document.getElementById("division").innerHTML = div
+        
+        </script>
+  
+</body>
+</html>
